@@ -76,6 +76,8 @@ VR is worth it when the experience is **R**are, **I**mpossible, **D**angerous or
 
 ## 🗺️ MVP status vs. future Unity version
 
+> ✅ **The Unity version is now built:** [🍳 Luna's Magic Kitchen](../lunas-magic-kitchen/), a Cardboard VR kitchen with 16 recipes, recorded voices and an APK.
+
 **This build is an interactive MVP made in Claude** (a single-file Claude artifact) to test whether the *Look · Reveal · Teleport · Mix* loop is fun and understandable for kids.
 
 | | ✅ Now: Claude artifact MVP | 🔜 Next: full Unity VR version |

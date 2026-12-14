@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Packages/com.vrsystems.cardboard-calibration/Runtime/Ruler/Ruler_Scene_xdpi.unity
+    guid: 5133818bb4d53534daa206aa65dc5a3e
+  - enabled: 1
+    path: Packages/com.vrsystems.cardboard-calibration/Runtime/Ruler/Ruler_Scene_ydpi.unity
+    guid: 30d963e1496906d4ca8e63ee73bd4b2e
+  - enabled: 1
+    path: Assets/LunaKitchen/LunaKitchen.unity
+    guid: 55ff2bcfbbea9d444b0423ac6daa5890
+  - enabled: 0
+    path: Assets/LunaMain/LunaMain.unity
+    guid: 1907cc51f5fcb2141bfd7cccb03d2661
+  m_configObjects:
+    Unity.XR.Oculus.Settings: {fileID: 11400000, guid: 613c7de3b12adf54b811c765264e6383, type: 2}
+    UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: f8231333845e9664b95bcae68b81a039, type: 2}
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: ff4a27cceb5998e43ba3c4a0a02404f3, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: bb54cd6c64005dd42b3155f52ce47e2c, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 2eb8442529a5ecb409f5dfdf7b9d0118, type: 2}
+  m_UseUCBPForAssetBundles: 0
